@@ -57,6 +57,7 @@ On the contrary, without labeling, it takes the user 3 years and 1 quarter.
 ## 01/21/2017
 - Write down the basic Coffman-Graham algorithm and basic graph representation. 
 
-
+# Week 1
+Project starts!
 
 
