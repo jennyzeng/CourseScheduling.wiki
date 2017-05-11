@@ -6,7 +6,7 @@ Report third draft
 - add two figures to illustrate the labeling process;
 - correct grammar mistakes. 
 
-## Week5
+## Week 5
 Report second draft
 - edit based on Professor's comments
 - find that there are different versions of the C-G algorithm
